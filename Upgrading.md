@@ -17,4 +17,4 @@ Non-Git
 
 See also
 --------
-* [Using Git](Git.md)
+* [Using Git](Git)

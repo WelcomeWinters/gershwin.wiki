@@ -29,6 +29,6 @@ The comments in [`inc/config.php`](../inc/config.php) are probably the greatest 
 
 See also
 --------
-* [“Events”](Events.md)
-* [Custom flood filters](Flood-Filters.md)
-* [Cache](Cache.md)
+* [“Events”](Events)
+* [Custom flood filters](Flood-Filters)
+* [Cache](Cache)

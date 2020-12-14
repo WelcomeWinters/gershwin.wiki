@@ -53,4 +53,4 @@ Input       | Output
 
 See also
 --------
-* [Configuration Basics](../Config.md)
+* [Configuration Basics](../Config)

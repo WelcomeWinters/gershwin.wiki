@@ -68,4 +68,4 @@ Event                 | Called                                             | Par
 
 See also
 --------
-* [Custom flood filters](Flood-Filters.md)
+* [Custom flood filters](Flood-Filters)
