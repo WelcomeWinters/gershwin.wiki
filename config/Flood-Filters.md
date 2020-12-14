@@ -105,4 +105,4 @@ $config['flood_filters'][] = array(
 
 See also
 --------
-* [Events](../events)
+* [Events](../Events.md)

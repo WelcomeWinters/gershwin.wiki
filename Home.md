@@ -7,29 +7,29 @@ While it is probable that most of this documentation will work for you, parts of
 
 Getting started
 ---------------
-* [Why Tinyboard?](why_tinyboard)
-* [Installing Tinyboard](installation)
-* [Configuration Basics](config)
-* [Introduction to the moderator interface](mod_interface)
+* [Why Tinyboard?](Why-Tinyboard.md)
+* [Installing Tinyboard](Installation.md)
+* [Configuration Basics](Config.md)
+* [Introduction to the moderator interface](Mod-Interface.md)
 
 Configuration
 -------------
-* [Cache](cache)
-* [DNS Blacklists (DNSBL)](dnsbl)
-* [Flood filters](flood_filters)
-* [Word filters](word_filters)
-* [reCAPTCHA](recaptcha)
-* [Boardlinks](boardlinks)
-* [Events](events)
-* [Markup syntax](markup)
+* [Cache](Cache.md)
+* [DNS Blacklists (DNSBL)](DNS-Blacklists.md)
+* [Flood filters](Flood-Filters.md)
+* [Word filters](Word-Filters.md)
+* [reCAPTCHA](Recaptcha.md)
+* [Boardlinks](Boardlinks.md)
+* [Events](Events.md)
+* [Markup syntax](Markup.md)
 
 Troubleshooting
 ---------------
-* [“Your request looks automated” error](your_request_looks_automated)
+* [“Your request looks automated” error](Your-Request-Looks-Automated.md)
 
 See also
 --------
-* [Using Git](git)
-* [Upgrading Tinyboard](upgrading)
-* [FreeBSD installation tips (updated 2018)](FreeBSD)
-* [Special:AllPages](special_allpages)
+* [Using Git](Git.md)
+* [Upgrading Tinyboard](Upgrading.md)
+* [FreeBSD installation tips (updated 2018)](FreeBSD.md)
+* [Special:AllPages](Special-Allpages.md)
